@@ -4,7 +4,7 @@ Training a [Unitree G1](https://github.com/google-deepmind/mujoco_menagerie/tree
 
 ## Demo
 
-https://github.com/user-attachments/assets/03_walking.mp4
+https://github.com/user-attachments/assets/fd6d79d6-0bfc-400b-ba9d-a8aae957fd3f
 
 *Early shuffling → gait development → walking with alternating foot contacts*
 
