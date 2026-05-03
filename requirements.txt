@@ -1,0 +1,6 @@
+mujoco
+stable-baselines3
+gymnasium
+numpy
+torch
+tqdm
